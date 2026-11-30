@@ -1,0 +1,9 @@
+
+# Cypress
+node_modules/
+config/.env
+config/ca.pem
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+coverage/
